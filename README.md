@@ -74,10 +74,11 @@ python main.py
 
 ## Demo
 
-## Demo
+![Invisibility Effect](assets/demo1.png)
 
-![Invisibility Effect](assets/demo.png)
+![Invisibility Effect](assets/demo2.png)
 
+![Invisibility Effect](assets/demo3.png)
 ## Sunday Fun Project
 
 This project is part of the Sunday Fun project series, focused on learning by building practical computer vision and software projects.
